@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-235548-A6E4-SeparatedDistancesDimensionUniformQuadraticDiameter",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "c660b2fab2e69724443bfb91b7522965f41cd9054ab1577983239ab3a1f8c40c",
+      "source": {
+        "revision": "4c30358712eaca8e76fd4104a7193b34b0d0290e",
+        "path": "README.md",
+        "sha256": "45dc5f262b15b9703d76c580215b52f15e613c6d6f5d52dc584a2a236fd4799b",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Some unsolved problems, printed page 6, Problem 20. The dimension-uniform reading appears explicitly in Ho’s introduction, before Theorem 1, and in Remark 9.",
+        "prior_credit": "Paul Erdős posed the diameter question. Boon Suan Ho refuted its dimension-uniform reading using configurations whose ambient dimension grows with their size, with an asymptotic diameter coefficient below one."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every $\\varepsilon>0$, does there exist a single threshold $N$ such that for every $n\\ge N$ and every positive integer $d$, every qualifying set $A\\subseteq\\mathbb{R}^d$ with $n$ points satisfies $\\operatorname{diam}(A)\\ge(1-\\varepsilon)n^2$? The proposed asymptotic lower bound is $(1+o(1))n^2$ as $n\\to\\infty$, with the error uniform over all positive dimensions.",
+          "title": "Erdős’s dimension-uniform quadratic diameter conjecture for separated distances",
+          "value": "A single size threshold must serve every positive dimension. The target makes it possible to verify a disproof by configurations whose ambient dimension grows with their size."
+        },
+        "zh": {
+          "statement": "是否对每个 $\\varepsilon>0$ 都存在同一个阈值 $N$，使得对所有 $n\\ge N$ 和所有正整数 $d$，每个满足下述条件且含 $n$ 个点的点集 $A\\subseteq\\mathbb{R}^d$ 都满足 $\\operatorname{diam}(A)\\ge(1-\\varepsilon)n^2$？所问的渐近下界是 $(1+o(1))n^2$，其中误差在 $n\\to\\infty$ 时对所有正维数一致趋于零。",
+          "title": "Erdős 对维数一致的分离距离二次直径猜想",
+          "value": "所有正维数共用同一个点数阈值。该命题可用环境维数随点数增长的一系列点集作形式化否证。"
+        }
+      }
+    }
+  }
 }
